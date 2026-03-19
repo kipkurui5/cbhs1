@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CBHS</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html">
+          <img src="images/LOGO.png" />
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html.html">ABOUT</a></li>
+            <li><a href="academic programs.html">ACADEMIC PROGRAMS</a></li>
+            <li><a href="BLOG.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1>About Us</h1>
+    </section>
+
+    <!--------about us content-->
+    <section class="about-us">
+      <div class="row">
+        <div class="about-col">
+          <h1>We Are The Flying Eagles</h1>
+          <p>
+            Transforming boys into men in Kenya At Large! <br />🏔️ Known as the
+            Flying Eagles, we soar in academic excellence and discipline 📚✨
+            <br />🎓 Top-tier Results <br />🦁 Strong Leadership <br />🏆
+            Holistic Growth Join the legacy of excellence! 🚀<br />
+            #ChebaraBoys #FlyingEagles #AcademicSuccess
+          </p>
+          <a href="" class="hero-btn red-btn">EXPLORE NOW</a>
+        </div>
+        <div class="about-col">
+          <img src="images/about" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Chebara Boys High School, located in Elgeyo Marakwet, is a premier
+        national-level institution known for its "Flying Eagles" spirit. The
+        school balances rigorous academic excellence (consistently posting
+        strong KCSE mean scores) with a deep-rooted culture of discipline and
+        spiritual growth. Students are encouraged to be "matured Christians"
+        while excelling in STEM fields, evidenced by their top-tier performance
+        in national science and engineering fairs.
+      </p>
+
+      <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+        <i class="fa fa-tiktok"></i>
+      </div>
+      <p>
+        Developed by <i class="fa fa-instagram"></i>at _kipkurui_enock on IG
+      </p>
+    </section>
+
+    <!--------javascript for toggle menu-->
+    <script>
+      var navLinks = document.getElementById("navLinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>

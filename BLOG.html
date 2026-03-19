@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CBHS</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html">
+          <img src="images/LOGO.png" />
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html.html">ABOUT</a></li>
+            <li><a href="academic programs.html">ACADEMIC PROGRAMS</a></li>
+            <li><a href="BLOG.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1>Eagles in Flight</h1>
+    </section>
+
+    <!-------blog page content-->
+    <section class="blog-content">
+      <div class="row">
+        <div class="blog-left">
+          <img src="images/cbbc" alt="" />
+          <h2>Soaring Higher: Celebrating Our Top Achievers!</h2>
+          <p>
+            Junior Secondary (Grade 10): Students engaging in "Integrated
+            Science" and "Pre-Technical Studies" using hands-on lab equipment.
+            Creative Arts: Learners creating models, paintings, and cultural
+            artifacts to build imagination and self-efficacy. Digital Literacy:
+            Students using computers or tablets for research and presentation, a
+            core competency of the new system. Community Projects: Groups
+            participating in environmental clean-ups or agricultural projects on
+            the school farm
+          </p>
+          <p>
+            Beyond the classrooms, CBC at Chebara Boys emphasizes building
+            well-rounded citizens through community service and environmental
+            stewardship. You will often see the Flying Eagles engaged in
+            tree-planting exercises or local cleanup projects, which are core
+            requirements of the curriculum's "Service Learning" component. These
+            activities help students develop a sense of responsibility and
+            leadership early in their academic journey.
+          </p>
+          <p>
+            The school's transition into Senior School in 2026 has also
+            triggered a massive upgrade in digital infrastructure. Students now
+            spend more time in renovated computer labs, mastering digital
+            literacy—a key competency for the modern workforce. This shift
+            ensures that every boy leaving Chebara is not just academically
+            bright but also tech-savvy and ready for the global digital economy.
+          </p>
+          <p>
+            Finally, the Arts and Sports Science pathway has brought a new
+            energy to the campus. Visuals of students practicing for national
+            music festivals or training on the rugby pitch are now categorized
+            as part of their formal CBC assessment. By professionalizing talent,
+            Chebara is ensuring that every student’s unique gift is recognized,
+            graded, and nurtured toward a viable future career.
+          </p>
+          <div class="comment-box">
+            <h3>Leave A Comment</h3>
+            <form class="comment-form">
+              <input type="text" placeholder="Enter Your Name" />
+              <input type="email" placeholder="Enter Your Email" />
+              <textarea rows="5" placeholder="Your Comment"></textarea>
+              <button type="Submit" class="hero-btn red-btn">
+                POST COMMENT
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="blog-right">
+          <h3>SUBJECTS</h3>
+          <div>
+            <span>English</span>
+            <span>101</span>
+          </div>
+          <div>
+            <span>Kiswahili</span>
+            <span>102</span>
+          </div>
+          <div>
+            <span> Mathematics Alt. A </span>
+            <span>121</span>
+          </div>
+          <div>
+            <span>Biology</span>
+            <span>231</span>
+          </div>
+          <div>
+            <span>Physics</span>
+            <span>232</span>
+          </div>
+          <div>
+            <span>Chemistry</span>
+            <span>233</span>
+          </div>
+          <div>
+            <span>History and Government</span>
+            <span>311</span>
+          </div>
+          <div>
+            <span>Geography</span>
+            <span>312</span>
+          </div>
+          <div>
+            <span>Christian Religious Education (CRE)</span>
+            <span>313</span>
+          </div>
+          <div>
+            <span>Agriculture</span>
+            <span>443</span>
+          </div>
+          <div>
+            <span>Business Studies</span>
+            <span>565</span>
+          </div>
+          <div>
+            <span>Computer Studies</span>
+            <span>451</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--------about us content-->
+
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Chebara Boys High School, located in Elgeyo Marakwet, is a premier
+        national-level institution known for its "Flying Eagles" spirit. The
+        school balances rigorous academic excellence (consistently posting
+        strong KCSE mean scores) with a deep-rooted culture of discipline and
+        spiritual growth. Students are encouraged to be "matured Christians"
+        while excelling in STEM fields, evidenced by their top-tier performance
+        in national science and engineering fairs.
+      </p>
+
+      <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+        <i class="fa fa-tiktok"></i>
+      </div>
+      <p>
+        Developed by <i class="fa fa-instagram"></i>at _kipkurui_enock on IG
+      </p>
+    </section>
+
+    <!--------javascript for toggle menu-->
+    <script>
+      var navLinks = document.getElementById("navLinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>

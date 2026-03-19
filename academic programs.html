@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CBHS</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html">
+          <img src="images/LOGO.png" />
+        </a>
+
+        <div class="nav-links" id="navLinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html.html">ABOUT</a></li>
+            <li><a href="academic programs.html">ACADEMIC PROGRAMS</a></li>
+            <li><a href="BLOG.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1>Academic Programs</h1>
+    </section>
+
+    <section class="courses">
+      <h1>CBHS</h1>
+      <p>The Eagles 🦅</p>
+
+      <div class="row">
+        <div class="course-col">
+          <h3>ACADEMICS</h3>
+          <p>
+            A center for academic excellence in Marakwet West, consistently
+            achieving top KCSE rankings and high university transition rates. We
+            specialize in rigorous STEM instruction and innovative science and
+            engineering programs.
+          </p>
+        </div>
+        <div class="course-col">
+          <h3>SPRITUAL AFFAIRS</h3>
+          <p>
+            Our spiritual programs are designed to instill strong moral values,
+            discipline, and a sense of purpose, ensuring our students excel not
+            only in academics but also in character.
+          </p>
+        </div>
+        <div class="course-col">
+          <h3>SPORTS⚽🏀</h3>
+          <p>
+            We are a regional powerhouse in sports, driven by the spirit of the
+            'Flying Eagles.' We believe in nurturing talent and building
+            character through competitive play and physical discipline.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="facilities">
+      <h1>Our Core values</h1>
+      <p>
+        Reverence for God, Academic Integrity, Uncompromising Discipline,
+        Excellence Resilience and Self-Reliance
+      </p>
+      <div class="row">
+        <div class="facilities-col">
+          <img src="images/prefects.jpg" alt="" />
+          <h3>Students Body</h3>
+          <p>
+            A disciplined, diverse group of young men focused on academic
+            excellence, spiritual growth, and leadership.
+          </p>
+        </div>
+        <div class="facilities-col">
+          <img src="images/trs.jpg" alt="" />
+          <h3>Dedicated Teachers</h3>
+          <p>
+            At Chebara, our teachers don't just instruct; they inspire
+            excellence.
+          </p>
+        </div>
+        <div class="facilities-col">
+          <img src="images/students.jpg" alt="" />
+          <h3>Students</h3>
+          <p>
+            we recently achieved a mean score of 8.186 in the 2024 KCSE, with
+            over 91% qualifying for direct university entry.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--------about us content-->
+
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Chebara Boys High School, located in Elgeyo Marakwet, is a premier
+        national-level institution known for its "Flying Eagles" spirit. The
+        school balances rigorous academic excellence (consistently posting
+        strong KCSE mean scores) with a deep-rooted culture of discipline and
+        spiritual growth. Students are encouraged to be "matured Christians"
+        while excelling in STEM fields, evidenced by their top-tier performance
+        in national science and engineering fairs.
+      </p>
+
+      <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+        <i class="fa fa-tiktok"></i>
+      </div>
+      <p>
+        Developed by <i class="fa fa-instagram"></i>at _kipkurui_enock on IG
+      </p>
+    </section>
+
+    <!--------javascript for toggle menu-->
+    <script>
+      var navLinks = document.getElementById("navLinks");
+
+      function showMenu() {
+        navLinks.style.right = "0";
+      }
+
+      function hideMenu() {
+        navLinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
